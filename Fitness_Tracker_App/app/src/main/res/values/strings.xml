@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">FitnessTracker</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="menu_insert">Insert</string>
+    <string name="menu_view">View</string>
+    <string name="menu_delete">Delete</string>
+
+    <!-- Fragment Insert -->
+    <string name="hint_calories">Calories</string>
+    <string name="hint_protein">Protein</string>
+    <string name="hint_fat">Fat</string>
+    <string name="button_insert">Insert</string>
+    <string name="insert_success">Data Inserted</string>
+    <string name="insert_failure">Data not Inserted</string>
+
+    <!-- Fragment View -->
+    <string name="no_data_found">No data found</string>
+
+    <!-- Fragment Delete -->
+    <string name="button_delete">Delete</string>
+    <string name="delete_success">Data Deleted</string>
+    <string name="delete_failure">Data not Deleted</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="delete">Delete</string>
+    <string name="welcome_to_fitlife">Welcome to Fitness</string>
+    <string name="navigate_using_the_menu">Navigate using the menu</string>
+    <string name="menu_home">Home</string>
+    <string name="protein">Protein</string>
+    <string name="insert">Insert</string>
+    <string name="fat">Fat</string>
+    <string name="nav_header_desc">Fitness</string>
+    <string name="nav_header_title">FitnessTracker</string>
+    <string name="nav_header_subtitle">fitnesstracker@gmail.com</string>
+    <string name="calories">Calories</string>
+</resources>
